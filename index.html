@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endstate Matrix Advisor</title>
+<link rel="icon" type="image/png" href="data/3.8.0/icons/brand/matrix.png">
+<link rel="stylesheet" href="app.css?v=bKQCJdwU-uBq">
+<style>
+  #status[data-state="ready"] { color: var(--good); }
+  #status[data-state="failed"], #note[data-state="failed"] { color: var(--bad); }
+</style>
+<meta name="description" content="Plan your Endstate Matrix runs in Wuthering Waves: which teams to bring, how to build them and the score to expect.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Endstate Matrix Advisor">
+<meta property="og:description" content="Plan your Endstate Matrix runs in Wuthering Waves: which teams to bring, how to build them and the score to expect.">
+<meta property="og:url" content="https://barleyiced.github.io/endstate-advisor/">
+<meta property="og:image" content="https://barleyiced.github.io/endstate-advisor/guide/matrix.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body data-bundle="data/3.8.0/?v=0zkiiFNM6dPlktOP" data-guide="start.png inventory.png plan.png matrix.png team.png profiles.png">
+<div class="app">
+<nav class="side" aria-label="Main">
+<div class="brand"><svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/><path d="M12 7l4.33 2.5v5L12 17l-4.33-2.5v-5z"/></svg><div><b>Endstate Matrix Advisor</b><small id="ver">game data</small></div></div>
+<label class="profile-pick" id="profile-pick" hidden><span>Profile</span><select id="profile" class="select" aria-label="Profile"></select></label>
+<div class="nav" id="nav"></div>
+<div class="grow"></div>
+<div class="foot" id="foot"></div>
+</nav>
+<main id="view" tabindex="-1"><div class="empty"><p id="status" role="status" data-state="busy">Starting…</p></div></main>
+</div>
+<section id="profiles" class="prof-page" hidden>
+<div class="page-head"><div><h1>Profiles</h1><div class="sub">Each profile lives in this browser only. Create one here, or import a profile export from the PC app; export one to move it.</div></div></div>
+<h2 class="section-title">Profiles in this browser</h2>
+<ul id="list" class="prof-list"></ul>
+<h2 class="section-title">Create a profile</h2>
+<div class="prof-import">
+<p class="row wrap"><label for="newName">Name</label> <input id="newName" class="text" size="24" maxlength="40" autocomplete="off" placeholder="e.g. your in-game name"> <button id="create" class="btn small" type="button">Create</button></p>
+<p class="muted">Starts empty and opens on Getting started, which walks you through your characters, their Sequences and your weapons.</p>
+<p id="createNote" role="status"></p>
+</div>
+<h2 class="section-title">Import a profile</h2>
+<div class="prof-import">
+<p><label for="file">Profile export file</label> <input type="file" id="file" accept=".gz,.json"></p>
+<div id="preview" class="prof-import" hidden>
+<p id="summary"></p>
+<ul id="problems"></ul>
+<p class="row wrap"><label><input type="radio" name="mode" id="modeCreate" value="create"> As a new profile</label> <label for="newId">saved as</label> <input id="newId" class="text" size="16" placeholder="blank = your own profile"></p>
+<p class="row wrap"><label><input type="radio" name="mode" id="modeReplace" value="replace"> Replacing</label> <select id="replaceId" class="select" aria-label="Profile to replace"></select></p>
+<p class="row wrap"><button id="import" class="btn small" type="button">Import</button> <button id="discard" class="btn small ghost" type="button">Discard</button></p>
+</div>
+<p id="note" role="status"></p>
+</div>
+</section>
+<div id="overlay" hidden></div>
+<div id="tip" role="tooltip"></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript>Endstate Matrix Advisor needs JavaScript.</noscript>
+<script type="module" src="main.js?v=bKQCJdwU-uBq"></script>
+</body>
+</html>
