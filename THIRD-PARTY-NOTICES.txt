@@ -1,7 +1,7 @@
 Endstate Matrix Advisor runs Riley Calcs' calculation code in riley.worker.js.
 
 Riley Calcs (wuwa_calc) - https://github.com/riley31415/wuwa_calc
-commit f63d70a9caa34ee819432046b685388eb4f20b9b
+commit 87afee7578a8c7cdbcf9e3907598c75cd6a36d7d
 License: ISC, as declared in its package.json.
 
 ISC License

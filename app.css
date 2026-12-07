@@ -250,6 +250,10 @@ main { min-width: 0; padding: 30px 36px 60px; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .progress { height: 8px; border-radius: var(--radius); background: var(--bg-2); overflow: hidden; border: 1px solid var(--line); }
 .progress > div { height: 100%; background: var(--accent); transition: width 0.4s; }
+
+.progress.busy, .progress.busy > div { background-image: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.16) 50%, transparent 70%); background-size: 200% 100%; animation: progress-slide 1.6s linear infinite; }
+@keyframes progress-slide { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .progress.busy, .progress.busy > div { animation: none; } }
 .bar { height: 6px; border-radius: var(--radius); background: var(--bg-2); overflow: hidden; }
 .bar > div { height: 100%; border-radius: var(--radius); background: var(--accent); }
 
