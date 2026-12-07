@@ -11,7 +11,7 @@ Plan your Endstate Matrix runs in Wuthering Waves: which teams to bring, how to 
 
 This repository holds the built site that GitHub Pages serves.
 
-Made by barleyiced ([YouTube](https://youtube.com/@barleyiced)).
+Made by barleyiced. Bug reports and feedback: message @byerly in [discord.gg/wutheringwaves](https://discord.gg/wutheringwaves).
 
 Wuthering Waves and its characters, artwork and game data © Kuro Games. All rights reserved by their owners.
 Endstate Matrix Advisor is an unofficial fan-made tool, not affiliated with or endorsed by Kuro Games.

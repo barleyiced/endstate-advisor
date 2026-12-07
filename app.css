@@ -115,7 +115,6 @@ main { min-width: 0; padding: 30px 36px 60px; }
 
 .credit-foot { display: flex; flex-direction: column; gap: 6px; margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 .credit-foot a { display: inline-flex; align-items: center; gap: 4px; vertical-align: bottom; }
-.credit-foot .yt-ico { flex: none; }
 .page-head { display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
 .page-head h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.01em; }
 .page-head .sub { color: #a3a6ae; margin-top: 4px; }
@@ -271,6 +270,8 @@ main { min-width: 0; padding: 30px 36px 60px; }
 .team-dpr .v { font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent); }
 .members { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .member { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+
+.member .cardart img.face { object-fit: contain; object-position: center; }
 .member .name { font-weight: 700; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .member .gear { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-height: 34px; }
 .member .wname { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
